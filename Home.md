@@ -41,13 +41,15 @@ _**Antoine Hoebaer**_
 ## Technologies utilisées
 
 * Laravel
-* MariaDB (MySQL pour les tests préliminaires)
+* MariaDB _(MySQL pour les tests préliminaires)_
 * Bootstrap
 * JQuery
 
 ## Documents générés/utilisés et schémas
 
 Le schéma de notre base de données est disponible à l'adresse suivante : [Diagramme de classes UML](https://github.com/hymedbsk/Projet-Web-Groupe-/blob/master/Base%20de%20donn%C3%A9es/base%20de%20donn%C3%A9e%20web.pdf)
+
+Voici le schéma de notre base de données : ![Schéma du diagramme de classes UML](https://github.com/hymedbsk/Projet-Web-Groupe-/blob/master/doc/schema-db.png)
 
 ## Rapports intermédiaires
 
@@ -56,6 +58,10 @@ Notre rapport d’analyse et cahier de charges est disponible sur GitHub à l’
 Nos rapports futurs seront disponible dans le dossier prévu à cet effet sur GitHub : [Repository GitHub > doc](https://github.com/hymedbsk/Projet-Web-Groupe-/tree/master/doc)
 
 ## Maquettes d'écrans
+
+![Accueil du site internet](https://github.com/hymedbsk/Projet-Web-Groupe-/blob/master/doc/maquette-accueil.png)
+
+![Menu en Responsive Design lorsque sur mobile)](https://github.com/hymedbsk/Projet-Web-Groupe-/blob/master/doc/maquette-menuResponsive.png)
 
 ## Backlog avec user stories
 
@@ -176,5 +182,5 @@ _**DomPDF :**_
 
 ## Manuels d'installation et utilisation
 
-A l’heure actuel, aucun manuel d’installation et/ou d’utilisation n’a encore été réalisé.
+A l’heure actuelle, aucun manuel d’installation et/ou d’utilisation n’a encore été réalisé.
 Il est prévu que suivant l’avancement du projet, nous en fassions un.
