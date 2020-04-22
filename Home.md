@@ -2,6 +2,8 @@
 
 **Groupe 16 - EPHEC Entreprendre**
 
+[Accéder à l'environnement web de ce projet](http://entreprendre.che2-ephec.be/)
+
 ## Présentation du projet
 
 ### Problématique
