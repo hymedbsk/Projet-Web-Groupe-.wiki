@@ -11,3 +11,8 @@ Les rapports intermédiaires et documents utiles sont tous rassemblé sur la bra
 # Documents utiles
 
 * [Schéma de la base de données](https://github.com/hymedbsk/Projet-Web-Groupe-/blob/master/doc/schema-db.png)
+
+# Liens utiles
+
+* [Atlassian Jira de "EPHEC Entreprendre"](http://ephec-entreprendre.atlassian.net/)
+* [Environnement web de ce projet](http://entreprendre.che2-ephec.be/)
