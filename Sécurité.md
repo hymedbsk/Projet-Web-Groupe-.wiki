@@ -21,3 +21,12 @@ C’est pourquoi on a mis en place plusieurs boucliers qui protègent notre site
 
 **Vérification par matricule :** Après avoir validé son email l’utilisateur n’a toujours aucun accès à la plateforme.
 La plateforme est réservée aux étudiants de l’Ephec et chaque étudiant possède un matricule  unique, le matricule sera donc vérifié par un administrateur qui pourra décider si l’utilisateur peut ou non accéder à la plateforme.
+
+### Requête HTTP:
+** Middleware : ** Le middleware fournit un mécanisme pratique pour filtrer les requêtes HTTP entrant dans l’application. 
+Dans la méthode handle on récupère l’utilisateur en cours ($request->user()) et on teste s’il s’agit d’un administrateur ($user->role === ‘admin’).
+Grâce au middleware on peut aussi bloquer les urls pour un certain type d’utilisateur celà permet donc d’éviter qu’un utilisateur simple est accès au panneau d’administration.
+
+
+
+
