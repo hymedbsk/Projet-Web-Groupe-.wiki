@@ -14,7 +14,10 @@ C’est pourquoi on a mis en place plusieurs boucliers qui protègent notre site
 ### Authentification :
 
 **ReCaptcha V2 :** La mise ne place d’un reCaptcha permet d’arrêter les bots et de protéger notre serveur.
+
 **Mot de passe :** Le mot de passe doit faire au minimum 8 caractères et nous utilisons un hachage Bcrypt sécurisé pour stocker les mots de passe des utilisateurs. Mais l’application  se chargera aussi de vérifier le mot de passe Bcrypt par rapport à la version non hachée fournie par l'utilisateur. Ainsi on limite le vol de compte et les attaque par force brute.
+
 **Vérification par Email :** Une fois qu’un utilisateur s’inscrit il est redirigé vers une page qui bloque tout les accès   tant qu’il n’a pas validé son addresse mail via le liens qui lui a été envoyer par mail. Cela nous permet d’éviter les faux compte.
+
 **Vérification par matricule :** Après avoir validé son email l’utilisateur n’a toujours aucun accès à la plateforme.
 La plateforme est réservée aux étudiants de l’Ephec et chaque étudiant possède un matricule  unique, le matricule sera donc vérifié par un administrateur qui pourra décider si l’utilisateur peut ou non accéder à la plateforme.
