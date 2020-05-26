@@ -49,9 +49,9 @@ _**Antoine Hoebaer**_
 
 ## Documents générés/utilisés et schémas
 
-Le schéma de notre base de données est disponible à l'adresse suivante : [Diagramme de classes UML](https://github.com/hymedbsk/Projet-Web-Groupe-/blob/master/Base%20de%20donn%C3%A9es/base%20de%20donn%C3%A9e%20web.pdf)
+Le schéma de notre base de données est disponible à l'adresse suivante : [Diagramme de classes UML]
 
-Voici le schéma de notre base de données : ![Schéma du diagramme de classes UML](https://github.com/hymedbsk/Projet-Web-Groupe-/blob/master/doc/schema-db.png)
+
 
 ## Rapports intermédiaires
 
