@@ -5,8 +5,9 @@
 * Pouvoir poser des questions à travers un formulaire de contact.
 * Pouvoir accéder aux différentes informations sur Ephec Entreprendre.
 * Pouvoir utiliser le site aisément sur smartphone.
+
 **… afin d’ :**
-Obtenir des informations sur Ephec Entreprendre.
+* Obtenir des informations sur Ephec Entreprendre.
 
 ## En tant qu’étudiant prestataire je voudrai : 
 * Pouvoir publier une annonce.
@@ -19,6 +20,7 @@ Obtenir des informations sur Ephec Entreprendre.
 * Pouvoir contacter les professeurs.
 * Pouvoir changer mon statut d’étudiant prestataire à étudiant entrepreneur.
 * Pouvoir demander à supprimer mon compte.
+
  **… afin de :**
 * Pouvoir gérer mes données personnelles.
 * Pouvoir prester une/plusieurs séance(s).
@@ -31,6 +33,7 @@ Obtenir des informations sur Ephec Entreprendre.
 * Pouvoir valider l’inscription des étudiants aux séances.
 * Pouvoir contacter les étudiants.
 * Pouvoir supprimer mon compte.
+
 **… afin de :**
 * Pouvoir créer des séances.
 * Pouvoir attribuer des élèves à ces séances.
@@ -45,6 +48,7 @@ Obtenir des informations sur Ephec Entreprendre.
 * Pouvoir modifier mes données personnelles.
 * Pouvoir changer mon statut d’étudiant entrepreneur à étudiant prestataire.
 * Pouvoir demander à supprimer mon compte.
+
 **… afin de :**
 * Pouvoir demander une/plusieurs séances sur un sujet précis.
 * Pouvoir gérer son compte et ses données personnelles.
