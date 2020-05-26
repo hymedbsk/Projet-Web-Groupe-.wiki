@@ -27,9 +27,9 @@
 * Pouvoir participer à la/aux séance(s).
 
 ### En tant que professeur je voudrai :
-* Pouvoir accéder à la liste des demandes et offres d’étudiants./hymed
-* Pouvoir créer une séance sur base de l’offre et de la demande des étudiants./antoine
-* Pouvoir ajouter des étudiants à la/aux séance(s).antoine
+* Pouvoir accéder à la liste des demandes et offres d’étudiants.
+* Pouvoir créer une séance sur base de l’offre et de la demande des étudiants.
+* Pouvoir ajouter des étudiants à la/aux séance(s).
 * Pouvoir valider l’inscription des étudiants aux séances.
 * Pouvoir contacter les étudiants.
 * Pouvoir supprimer mon compte.
