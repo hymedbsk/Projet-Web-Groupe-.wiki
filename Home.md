@@ -34,7 +34,7 @@ _**Antoine Hoebaer**_
 _**Laravel et site web :**_
 
   * https://laravel.com/docs/5.8/
-  * https://laravel.com/docs/5.8/middleware 
+   
   * https://api.jquery.com/
   * https://getbootstrap.com/docs/4.4/getting-started/introduction/
 
