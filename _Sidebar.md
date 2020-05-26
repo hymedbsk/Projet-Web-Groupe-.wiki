@@ -1,5 +1,8 @@
-**1. [Description du projet]( https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/1.-Description-du-projet)**
-
-**2. [User Stories](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Users-Stories)**
-
-**3. [Justification du choix de front-end](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Front-end)**
+#### 1. [Description du projet]( https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/1.-Description-du-projet)
+#### 2. [User Stories](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Users-Stories)
+#### 3. [Front-end](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Front-end)
+#### 4. [Back-end](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Back-end)
+#### 5. [Architecture, fonctionnement et déploiement](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Architecture,-fonctionnement-et-d%C3%A9ploiement)
+#### 6. [Diagramme de classe ](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Diagramme-de-classes)
+#### 7. [La base de données](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/La-base-de-donn%C3%A9es)
+#### 8. [Diagramme de base de données](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Diagramme-de-la-base-de-donn%C3%A9es)
