@@ -1,6 +1,6 @@
-# Demande du client 
+## Demande du client 
 
-## En tant qu’utilisateur lambda je voudrai : 						
+### En tant qu’utilisateur lambda je voudrai : 						
 * Pouvoir accéder à un site clair et bien organisé.
 * Pouvoir poser des questions à travers un formulaire de contact.
 * Pouvoir accéder aux différentes informations sur Ephec Entreprendre.
@@ -9,7 +9,7 @@
 **… afin d’ :**
 * Obtenir des informations sur Ephec Entreprendre.
 
-## En tant qu’étudiant prestataire je voudrai : 
+### En tant qu’étudiant prestataire je voudrai : 
 * Pouvoir publier une annonce.
 * Pouvoir m’inscrire sur le site en tant qu’étudiant prestataire.
 * Pouvoir me connecter.
@@ -26,7 +26,7 @@
 * Pouvoir prester une/plusieurs séance(s).
 * Pouvoir participer à la/aux séance(s).
 
-## En tant que professeur je voudrai :
+### En tant que professeur je voudrai :
 * Pouvoir accéder à la liste des demandes et offres d’étudiants./hymed
 * Pouvoir créer une séance sur base de l’offre et de la demande des étudiants./antoine
 * Pouvoir ajouter des étudiants à la/aux séance(s).antoine
@@ -39,7 +39,7 @@
 * Pouvoir attribuer des élèves à ces séances.
 * Pouvoir informer les étudiants de leur(s) inscription(s) à la/aux séance(s).
 
-## En tant qu’étudiant entrepreneur je voudrai :
+### En tant qu’étudiant entrepreneur je voudrai :
 * Pouvoir m’inscrire en tant qu’étudiant entrepreneur
 * Pouvoir poster une annonce sur la plateforme.
 * Pouvoir voir quand auront lieu les activités.
