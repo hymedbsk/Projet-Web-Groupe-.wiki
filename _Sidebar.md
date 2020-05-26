@@ -11,5 +11,5 @@
 #### R11. [Tout les liens du projet](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Tout-les-liens-du-projet)
 #### R12. [Documents](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Documents)
 #### R13 [Tests unitaires](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Tests-unitaires)
-#### R14 [Aspect Sécurité](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Aspect-sécurité)
+#### R14 [Aspect Sécurité](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Sécurité)
 #### R15 [Bonus](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Bonus)
