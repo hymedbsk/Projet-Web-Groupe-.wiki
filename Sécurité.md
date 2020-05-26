@@ -22,10 +22,18 @@ C’est pourquoi on a mis en place plusieurs boucliers qui protègent notre site
 **Vérification par matricule :** Après avoir validé son email l’utilisateur n’a toujours aucun accès à la plateforme.
 La plateforme est réservée aux étudiants de l’Ephec et chaque étudiant possède un matricule  unique, le matricule sera donc vérifié par un administrateur qui pourra décider si l’utilisateur peut ou non accéder à la plateforme.
 
-### Requête HTTP:
-** Middleware : ** Le middleware fournit un mécanisme pratique pour filtrer les requêtes HTTP entrant dans l’application. 
+### Requête HTTP :
+**Middleware :** Le middleware fournit un mécanisme pratique pour filtrer les requêtes HTTP entrant dans l’application. 
 Dans la méthode handle on récupère l’utilisateur en cours ($request->user()) et on teste s’il s’agit d’un administrateur ($user->role === ‘admin’).
 Grâce au middleware on peut aussi bloquer les urls pour un certain type d’utilisateur celà permet donc d’éviter qu’un utilisateur simple est accès au panneau d’administration.
+
+**Le throttle :** En cas d’un certain nombre de connexions avortées (5 par défaut) on bloque l’accès pour le couple « email / adresse IP » pendant une minute.
+Mais permet aussi de limiter les connexions et transaction, et requête pour éviter d’inonder et de bloquer le serveur.
+
+**La  protection CSRF :** L’application génère automatiquement un "token" CSRF pour chaque session utilisateur active gérée par l'application. Ce jeton est utilisé pour vérifier que l'utilisateur authentifié est bien celui qui fait les demandes à l'application.
+Chaque fois qu’un formulaire HTML  est utilisé dans l’application, un champ de jeton CSRF masqué est inclu dans chaque formulaire afin que le middleware de protection CSRF puisse valider la demande.
+
+**La requêtes de formulaire :** Les requêtes de formulaire est le deuxième mur qui filtre les requêtes http avant qu’elles n'atteignent le contrôleur. Elles vérifient si les données envoyées sont bien conformes à ce qui est attendu.
 
 
 
