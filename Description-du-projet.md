@@ -1,4 +1,4 @@
-# Description du projet
+
 
 ## Présentation du client
 Ephec Entreprendre a pour objectif d'accompagner, de mettre en lumière et en réseau les étudiants et les anciens à profil entrepreneur.
