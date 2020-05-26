@@ -33,8 +33,14 @@ Mais permet aussi de limiter les connexions et transaction, et requête pour év
 **La  protection CSRF :** L’application génère automatiquement un "token" CSRF pour chaque session utilisateur active gérée par l'application. Ce jeton est utilisé pour vérifier que l'utilisateur authentifié est bien celui qui fait les demandes à l'application.
 Chaque fois qu’un formulaire HTML  est utilisé dans l’application, un champ de jeton CSRF masqué est inclu dans chaque formulaire afin que le middleware de protection CSRF puisse valider la demande.
 
-**La requêtes de formulaire :** Les requêtes de formulaire est le deuxième mur qui filtre les requêtes http avant qu’elles n'atteignent le contrôleur. Elles vérifient si les données envoyées sont bien conformes à ce qui est attendu.
+**Les requêtes de formulaire :** Les requêtes de formulaire est le deuxième mur qui filtre les requêtes http avant qu’elles n'atteignent le contrôleur. Elles vérifient si les données envoyées sont bien conformes à ce qui est attendu.
 
+### Les transactions avec la base de donnée : 
+
+**L'assignation de masse :** Lors de la création d'un nouveau modèle, on transmet un tableau d'attributs au constructeur du modèle. Ces attributs sont ensuite affectés au modèle via une assignation de masse. C'est pratique; cependant, cela peut être un sérieux problème de sécurité lors de la transmission aveugle des entrées utilisateur dans un modèle.
+Si l'entrée de l'utilisateur est aveugle est passé dans un model, l'utilisateur est libre de modifier tout et tous les attributs du modèle. Pour cette raison, tous les modèles se protègent contre l'affectation de masse par défaut. En utilisant fillable, un tableau qui définit les attributs modifiable via ce model. Et guarded pour la logique inverse.
+
+** Générateur de requête :** Le générateur de requêtes de base de données de l’application fournit une interface pratique et fluide pour créer des requêtes de base de données. Le générateur de requêtes utilise la liaison de paramètre PDO pour protéger l’application contre les attaques par injection SQL.
 
 
 
