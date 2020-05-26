@@ -1,1 +1,1 @@
-### [R1.Description du projet]( https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/1.-Description-du-projet)
+### [R1. Description du projet]( https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/1.-Description-du-projet)
