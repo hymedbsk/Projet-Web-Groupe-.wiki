@@ -17,7 +17,7 @@ Pour exécuter les container on utilise un docker-compose.
 
 
 ### Infrastructure du site web 
-![Schéma de l'infrastructure du site ](https://github.com/hymedbsk/Projet-Web-Groupe-/tree/master/doc)
+![Schéma de l'infrastructure du site](https://github.com/hymedbsk/Projet-Web-Groupe-/blob/master/doc/Sch%C3%A9ma%20r%C3%A9seau.png)
 
 Pour le déploiement des dossiers sur le serveur nous avons utiliser Filezilla pour transférer les dossier de l’application dans le serveurs. Ensuite nous utilisons la commande :
 
