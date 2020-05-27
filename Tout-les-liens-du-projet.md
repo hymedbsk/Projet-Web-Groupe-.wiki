@@ -4,4 +4,4 @@ Le lien de la [documentation](https://documenter.getpostman.com/view/11206436/Sz
 
 Le lien du [Jira]( https://ephec-entreprendre.atlassian.net/secure/BrowseProjects.jspa)
 
-Le lien du [Clockify] (https://clockify.me/bookmarks/5ecea98bae1ed2769688e153)
+Le lien du [Clockify](https://clockify.me/bookmarks/5ecea98bae1ed2769688e153)
