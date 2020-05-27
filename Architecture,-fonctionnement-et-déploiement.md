@@ -12,8 +12,17 @@ Une fois connecter un étudiant peut ajouter une annonce ou alors consulter les 
 Ensuite les professeurs eux gère la vérifications des nouveaux inscrit, les étudiants et les séances. Un professeurs peut créer une nouvelle séance et y inscrire les étudiants.
 
 # Déploiement
-L’installation et la configuration du service web et de base de donnée s’est entièrement faite sous Docker, pour web nous avons crée nous-même le Dockerfile qui a été construit via Dockerhub pour devenir une image, par contre pour la base de donnée nous avons utilisé l’image offciel de Mariadb ainsi qu’un fichier d’environnement pour y stocker les logs de la base de donnée.
-Pour exécuter les container on utilise un docker-compose.
+L’installation et la configuration du service web et de la base de donnée s’est entièrement faite sous Docker.
+En ce qui concerne le web nous avons créé le Dockerfile qui a été construit via Docker Hub et nous en avons utilisé l’image.
+A l'inverse, nous avons utilisé une image officiel de Mariadb pour la base de donnée ainsi qu’un fichier d’environnement pour y stocker les logs.
+Pour exécuter les containers, nous faisons appel à un docker-compose.
+
+Pour le déploiement nous avons utilisé Filezilla pour transférer les dossiers de l’application dans le serveur. Ensuite nous avons utilisé la commande :
+
+docker cp 
+
+pour copier les dossiers dans le containers.
+
 
 
 ### Infrastructure du site web 
