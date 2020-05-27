@@ -33,21 +33,22 @@ _**Antoine Hoebaer**_
 ### Hymed
 * Tout le front-end;
 * Mise en place du contenu de la page d'accueil;
-* 
 * Toute les fonctionnalités relatives à l'authentification(inscription, connexion, etc);
 * Toute les fonctionnalités relatives aux partages d'annonces(création, suppression, modification, etc);
 * Toute les fonctionnalités relatives à la gestion des utilisateurs(création, suppression, modification, etc);
-* Gestion des accès
+* Gestion des accès;
 * Mise en place du Tchat;
-* 
 * Élaboration de la base de données;
 * Sécurisation du VPS;
 * Installation du service web;
 * Installation du service de base de données;
 * Sécurisation des services;
+* Sécurisation du site web;
 * Mise en place de Https;
 * Création de la documentation;
 * Mise en place des tests unitaires;
+* Déploiement de ses fonctionnalités sur le serveur;
+* Rédaction du rapport final;
 
 
 ### Antoine 
@@ -58,6 +59,11 @@ _**Antoine Hoebaer**_
 * Sécurisation du service de base de données;
 * Déploiement de ses fonctionnalités sur le serveur;
 * Rédaction du rapport final;
+
+### Melvin 
+* Générateur de PDF;
+* Les condition d'utilisation;
+* Notification (non-fonctionnel);
 
 
 
