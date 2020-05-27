@@ -12,7 +12,7 @@ Cette sensation d’absence d’implication n’a en rien favorisé nos relation
 
 Bien que je partage l’avis d’Hymed sur ces derniers points, je ne partage pas la manière dont Hymed pouvait parfois parler à Melvin, que je trouvais rude et peu diplomatique.
 
-Ce paragraphe a été écrit par Antoine H. et ses propos n’engagent que lui.
+Note : Cette section été écrite par Antoine
 
 ## Outils utilisés :
 * Groupe Messenger : peu pratique pour la communication au sein du groupe. 
