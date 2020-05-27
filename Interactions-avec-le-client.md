@@ -1,0 +1,3 @@
+Au début du projet, il y a eu une erreur de communication concernant la teneur du projet.  Il a donc fallu prendre un rendez-vous pour clarifier le but et contenu du projet, ce dont Hymed c’est chargé car Melvin et moi étions en stage à ce moment.
+
+Avec l’arrivée du coronavirus, les interactions avec le client, déjà faibles, sont devenues inexistantes, voir nulles. Cela n’a été un gros problème en soi car le projet avait été bien compris par l’ensemble du groupe. Le seul problème, minime, rencontré a été l’absence de réponses quant aux consignes concernant la police ainsi que les logos à utiliser.
