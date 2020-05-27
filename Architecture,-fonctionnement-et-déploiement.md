@@ -12,8 +12,10 @@ Une fois connecter un étudiant peut ajouter une annonce ou alors consulter les 
 Ensuite les professeurs eux gère la vérifications des nouveaux inscrit, les étudiants et les séances. Un professeurs peut créer une nouvelle séance et y inscrire les étudiants.
 
 # Déploiement
+L’installation et la configuration du service web et de base de donnée s’est entièrement faite sous Docker, pour web nous avons crée nous-même le Dockerfile qui a été construit via Dockerhub pour devenir une image, par contre pour la base de 
 
-Pour le déploiement nous avons utiliser Filezilla pour transférer les dossier de l’application dans le serveurs. Ensuite nous utilisons la commande :
+
+Pour le déploiement des dossiers sur le serveur nous avons utiliser Filezilla pour transférer les dossier de l’application dans le serveurs. Ensuite nous utilisons la commande :
 
 `docker cp SourcePath container:DestPath` 
 
