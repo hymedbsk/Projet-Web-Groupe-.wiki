@@ -16,6 +16,8 @@ L’installation et la configuration du service web et de base de donnée s’es
 Pour exécuter les container on utilise un docker-compose.
 
 
+
+
 Pour le déploiement des dossiers sur le serveur nous avons utiliser Filezilla pour transférer les dossier de l’application dans le serveurs. Ensuite nous utilisons la commande :
 
 `docker cp SourcePath container:DestPath` 
