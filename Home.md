@@ -38,6 +38,7 @@ _**Antoine Hoebaer**_
 * Toute les fonctionnalités relatives à la gestion des utilisateurs(création, suppression, modification, etc);
 * Gestion des accès;
 * Mise en place du Tchat;
+* Mise en place du formulaire de contact;
 * Élaboration de la base de données;
 * Sécurisation du VPS;
 * Installation du service web;
