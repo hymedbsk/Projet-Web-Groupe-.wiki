@@ -1,6 +1,8 @@
 # Présentation architecture
 
-Laravel suit l’architecture MVC, chaque table de la base de données possède un modèle qui est utilisé par les contrôleurs lorsqu’il faut récupérer des données ou en enregistrer. La récupération se fait dans le contrôleurs mais une partie de la manipulation se passe également dans la vue. 
+Laravel suit l’architecture MVC : chaque table de la base de données possède un modèle qui est utilisé par les contrôleurs lorsqu’il faut récupérer des données ou en enregistrer. 
+La récupération se fait dans le contrôleurs mais une partie de la manipulation se passe également dans la vue. 
+
 Par exemple lorsque l’on doit récupérer tous les étudiants pour les afficher, le contrôleur récupère les données à travers le model et les stock dans une variable qu’il envoie à la vue. La vue la récupère et la parcourt avec un foreach() pour afficher les données.
 
 ## Arborescence d’une application Laravel en 5.8
@@ -17,14 +19,14 @@ Par exemple lorsque l’on doit récupérer tous les étudiants pour les affiche
 
 
 # Fonctionnement du site 
-Le site web est divisée en 2 parties, la partie étudiante et la partie professeur, cette dernière disposant de plus de fonctionnalités et de droits que la première (gestion des événements, gestion des droits, validation des étudiants, …).
+Le site web est divisée en 2 parties, la partie étudiante et la partie professeur, qui dispose de plus de fonctionnalités et de droits que la première (gestion des événements, gestion des droits, validation des étudiants, …).
 
 Pour commencer les étudiants doivent s’inscrire .
-Étant une plateforme réservé aux élèves de l’Ephec , pour pouvoir accéder à la plateforme et y ajouter une annonce, les données entrées par l’étudiant lors de l’inscription (comme le matricule) devront être validées par un professeur. 
+Étant une plateforme réservé aux élèves de l’Ephec, pour pouvoir accéder à la plateforme et y ajouter une annonce, les données entrées par l’étudiant lors de l’inscription (comme le matricule) devront être validées par un professeur. 
 
-Une fois connecté et approuvé un étudiant peut ajouter une annonce ou alors consulter les annonces déjà existantes.
+Une fois connecté et approuvé, un étudiant peut ajouter une annonce, afficher les événements auxquels il est inscrit ou encore consulter les annonces déjà existantes.
 
-De leur coté, les professeurs gèrent la vérification des nouveaux inscrits, les étudiants et les séances. Un professeurs peut créer une nouvelle séance et y inscrire des étudiants.
+De leur coté, les professeurs gèrent la vérification des nouveaux inscrits, les étudiants et les séances. Un professeur peut créer une nouvelle séance et y inscrire des étudiants.
 
 
 # Déploiement
