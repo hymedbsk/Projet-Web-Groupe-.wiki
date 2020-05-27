@@ -28,6 +28,16 @@ _**Antoine Hoebaer**_
 * ReactJS
 * Git
 
+## Répartition du travail :
+
+### Antoine 
+* Toute les fonctionnalités relatives aux séances;
+* Validation des utilisateurs;
+* La gestion des accès à la plateforme;
+* Déploiement de ses fonctionnalités sur le serveur;
+* Rédaction du rapport final;
+
+
 
 ### Références
 
