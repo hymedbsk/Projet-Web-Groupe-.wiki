@@ -1,6 +1,9 @@
 ## Hymed
 
-D’un point de vue apprentissage je n’ai pas énormément appris car je savais déjà faire une grande partie des fonctionnalités demandées, ce projet m’a quand même permis d’apprendre comment fonctionne un tchat en ligne. Cette technologie était totalement nouvelle pour moi et je suis très content de l’avoir apprise.  J’ai acquis des connaissance en sécurité de base de données. Je suis très heureux de voir les résultats d’un travail fournit par groupe qui, initialement, aurait dû être partagé à 3 mais qui s’est fait en groupe de 2, Antoine et moi-même.
+D’un point de vue apprentissage je n’ai pas énormément appris car j'avais déjà les compétences pour réaliser une grande partie des fonctionnalités demandées.  
+Ce projet m’a quand même permis d’apprendre comment fonctionne un tchat en ligne. Cette fonctionnalité était totalement nouvelle pour moi et je suis très content de l’avoir apprise.  J’ai également acquis des connaissance en sécurité de base de données. 
+
+Je suis très heureux de voir les résultats d’un travail fournit par groupe qui, initialement, aurait dû être partagé à 3 mais qui s’est fait en groupe de 2, Antoine et moi-même.
 
 En ce qui concerne la collaboration, il est vraiment regrettable que la mauvaise foi de Melvin ai cassé l'entente du groupe. Dû à son comportement excessif et son manque d’envie de travailler moi et Antoine somme retrouvé seul assez rapidement.
 
