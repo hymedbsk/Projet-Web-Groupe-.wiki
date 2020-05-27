@@ -3,6 +3,18 @@
 Laravel suit l’architecture MVC, chaque table de la base de données possède un modèle qui est utilisé par les contrôleurs lorsqu’il faut récupérer des données ou en enregistrer. La récupération se fait dans le contrôleurs mais une partie de la manipulation se passe également dans la vue. 
 Par exemple lorsque l’on doit récupérer tous les étudiants pour les afficher, le contrôleur récupère les données à travers le model et les stock dans une variable qu’il envoie à la vue. La vue la récupère et la parcourt avec un foreach() pour afficher les données.
 
+## Arborescence d’une application Laravel en 5.8
+
+* app: contient les éléments essentiels de l'application tout ce qui concerne la communication donc des contrôleurs des routes à tous les fournisseurs de services.
+* bootstrap : Contient les scripts d'initialisation de laravel pour le chargement automatique des classes, fixations de l'environnement et des chemins;
+* config: Contient toute les configurations: app, auth,cache, etc;
+* database : Contient les migrations et population;
+* public: Contient tout ce qui doit apparaître dans le dossier public du site (css, image, js);
+* resources: Contient les vues, fichier de langage et assets;
+* routes : Contient tout le routage de l’application
+* storage: Contient les données temporaires de l'application (cache, vue compilées, clés de session);
+* tests: C’est le dossier réservé au test unitaire
+
 
 # Fonctionnement du site 
 Le site web est divisée en 2 parties, la partie étudiante et la partie professeur, cette dernière disposant de plus de fonctionnalités et de droits que la première (gestion des événements, gestion des droits, validation des étudiants, …).
