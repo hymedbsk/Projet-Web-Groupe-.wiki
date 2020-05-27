@@ -19,9 +19,9 @@ Pour exécuter les containers, nous faisons appel à un docker-compose.
 
 Pour le déploiement nous avons utilisé Filezilla pour transférer les dossiers de l’application dans le serveur. Ensuite nous avons utilisé la commande :
 
-docker cp 
+**docker cp **
 
-pour copier les dossiers dans le containers.
+pour copier les dossiers dans le container.
 
 
 
