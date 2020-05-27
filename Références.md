@@ -4,10 +4,9 @@ _**Documentation officielle :**_
 
 1. Laravel et site web :
 
-  * https://laravel.com/docs/5.8/
-  
-  * https://api.jquery.com/
-  * https://getbootstrap.com/docs/4.4/getting-started/introduction/
+      * https://laravel.com/docs/5.8/
+      * https://api.jquery.com/
+      * https://getbootstrap.com/docs/4.4/getting-started/introduction/
 
 2. Base de données :
 
