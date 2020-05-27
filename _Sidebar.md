@@ -13,3 +13,9 @@
 #### R13 [Tests unitaires](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Tests-unitaires)
 #### R14 [Aspect Sécurité](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Sécurité)
 #### R15 [Bonus](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Bonus)
+#### R16 [Références](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Références)
+#### R17 [Interaction avec le client](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Interactions-avec-le-client)
+#### R18 [Fonctionnement du groupe](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Fonctionnement-du-groupe)
+#### R19 [Résumés personnels](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Résumés-personnels)
+
+
