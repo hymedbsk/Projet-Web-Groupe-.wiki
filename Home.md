@@ -32,7 +32,14 @@ _**Antoine Hoebaer**_
 
 ### Hymed
 * Tout le front-end;
-* Toute les fonctionnalités relatives a l'authentification(inscription, connexion, etc);
+* Mise en place du contenu de la page d'accueil;
+* 
+* Toute les fonctionnalités relatives à l'authentification(inscription, connexion, etc);
+* Toute les fonctionnalités relatives aux partages d'annonces(création, suppression, modification, etc);
+* Toute les fonctionnalités relatives à la gestion des utilisateurs(création, suppression, modification, etc);
+* Gestion des accès
+* Mise en place du Tchat;
+* 
 * Élaboration de la base de données;
 * Sécurisation du VPS;
 * Installation du service web;
