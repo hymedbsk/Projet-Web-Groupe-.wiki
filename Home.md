@@ -30,10 +30,25 @@ _**Antoine Hoebaer**_
 
 ## Répartition du travail :
 
+### Hymed
+* Tout le front-end;
+* Toute les fonctionnalités relatives a l'authentification(inscription, connexion, etc);
+* Élaboration de la base de données;
+* Sécurisation du VPS;
+* Installation du service web;
+* Installation du service de base de données;
+* Sécurisation des services;
+* Mise en place de Https;
+* Création de la documentation;
+* Mise en place des tests unitaires;
+
+
 ### Antoine 
-* Toute les fonctionnalités relatives aux séances;
+* Toute les fonctionnalités relatives aux séances (ajout, création, etc);
 * Validation des utilisateurs;
 * La gestion des accès à la plateforme;
+* Élaboration de la base de données;
+* Sécurisation du service de base de données;
 * Déploiement de ses fonctionnalités sur le serveur;
 * Rédaction du rapport final;
 
