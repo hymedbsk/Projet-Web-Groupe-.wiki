@@ -5,7 +5,8 @@ Ephec Entreprendre a pour objectif d'accompagner, de mettre en lumière et en r�
 En insufflant à tous les étudiants tout au long de leurs études cet esprit d'entreprendre, fait de persévérance, de créativité, d'optimisme, d'esprit d'équipe et d'autonomie, ils les incitent à se mettre en projet, ce qui favorise leur future employabilité. 
 
 ## Problématique
-EPHEC Entreprendre voudrait faciliter la communication entre les étudiants et les différentes entreprises, mais aussi aider les entreprises à trouver les étudiants qui leur faut. 
-
+EPHEC Entreprendre ne dispose pas d'infrastructure centralisée ni de support permettant la mise en place de séances données par des étudiants prestataires (ayant un background dans un domaine) aux étudiants entrepreneurs.
 ## Solution 
-Le projet consiste à créer une plateforme de mise en contact d'étudiants prestataires de services avec des étudiants entrepreneurs présentant des demandes à réaliser en tant que jobs étudiants. La plateforme doit être facile d’utilisation tant sur ordinateur que sur appareil mobile (tablette et smartphone).
+EPHEC Entreprendre souhaite disposer d’un site web, géré par des professeurs, où les étudiants pourront s’entraider en offrant leurs expériences et connaissances à ceux qui en feront la demande.
+Les étudiants prestataires pourront y proposer leur services et les professeurs auront la possibilité de créer des ateliers et d’y ajouter les étudiants entrepreneurs intéressés et/ou demandeurs.
+
