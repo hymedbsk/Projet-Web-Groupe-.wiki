@@ -1,8 +1,8 @@
 ## Références
 
-_**Documentation officielle :**_
+_***Documentation officielle :***_
 
-_*Laravel et site web :*_
+_**Laravel et site web :**_
 
   * https://laravel.com/docs/5.8/
    
