@@ -1,4 +1,4 @@
-#### R1. [Description du projet]( https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/1.-Description-du-projet)
+#### R1. [Description du projet]( https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Description-du-projet)
 #### R2. [User Stories](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Users-Stories)
 #### R3. [Front-end](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Front-end)
 #### R4. [Back-end](https://github.com/hymedbsk/Projet-Web-Groupe-/wiki/Back-end)
